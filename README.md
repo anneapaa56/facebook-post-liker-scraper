@@ -12,11 +12,11 @@
 
 ## Overview
 
-This project provides a small Python interface for the `bhansalisoft/facebook-post-liker-scraper` Apify Actor. Supply the Actor input as a JSON object. The wrapper starts the Actor, waits for it to finish, retrieves the default dataset, and saves the returned records to a local JSON file.
+This project provides a small Python interface for the [bhansalisoft/facebook-post-liker-scraper](https://apify.com/bhansalisoft/facebook-post-liker-scraper) Apify Actor. Supply the Actor input as a JSON object. The wrapper starts the Actor, waits for it to finish, retrieves the default dataset, and saves the returned records to a local JSON file.
 
 ### Features
 
-- Run the `bhansalisoft/facebook-post-liker-scraper` Apify Actor.
+- Run the [bhansalisoft/facebook-post-liker-scraper](https://apify.com/bhansalisoft/facebook-post-liker-scraper) Apify Actor.
 - Pass Actor-specific parameters through an input JSON file without changing the wrapper.
 - Wait for the Actor run to finish.
 - Retrieve all available items from the default dataset.
@@ -27,7 +27,7 @@ This project provides a small Python interface for the `bhansalisoft/facebook-po
 
 - Python 3.9 or later
 - An Apify account and API token
-- Access to the `bhansalisoft/facebook-post-liker-scraper` Actor
+- Access to the [bhansalisoft/facebook-post-liker-scraper](https://apify.com/bhansalisoft/facebook-post-liker-scraper) Actor
 
 ## Installation
 
